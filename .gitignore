@@ -1,0 +1,64 @@
+# --- secrets / credentials (never commit) ---
+.env
+.env.*
+*.pem
+*.key
+*.ppk
+id_rsa
+id_ed25519
+id_ecdsa
+*.gh_token
+.gh_token
+.neocities_token
+*_token
+.secret-literals
+secrets.*
+credentials.*
+*credentials.json
+# --- runtime state, logs, caches ---
+logs/
+*.log
+state/
+*.pid
+*.sock
+.cache/
+# --- python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+*-venv/
+# --- node ---
+node_modules/
+# --- build artefacts ---
+.pio/
+.pioenvs/
+build/
+dist/
+*.elf
+*.a
+*.o
+*.so
+# --- heavy binaries: back up code, not blobs ---
+*.qcow2
+*.img
+*.iso
+*.gguf
+*.apk
+*.db
+*.sqlite*
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.mp4
+*.mkv
+
+# --- IR Remote DB (third-party data, rebuilt by irdb/update.sh) ---
+irdb/src/
+irdb/dist/
+irdb/dist.tmp/
+
+# --- local session notes (kept out of the repo) ---
+STATUS.md
